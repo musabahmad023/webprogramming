@@ -1,0 +1,82 @@
+   /*This is called internal styling or internal css*/
+   /*
+    tag/element selector :- Tag element selector is used with tags like header which are uniqu for whole code while it can not be used for div because div is being used certain times
+    id selector
+    class selector
+    */
+   header {
+       width: 100%;
+       height: 160px;
+       background-color: black;
+   }
+
+   .logo {
+       /*this is called class selector*/
+       width: 25%;
+       height: 100%;
+       background-color: aliceblue;
+       float: left;
+   }
+
+   .title {
+       width: 35%;
+       height: 100%;
+       background-color: aqua;
+       float: left;
+   }
+
+   header div nav ul {
+       /*it is to give absolute path to ul */
+       list-style: none;
+   }
+
+   .logo {
+       border: 1px solid black;
+       border-top-left-radius: 140px;
+       border-bottom-left-radius: 140px;
+   }
+
+   .headernavli {
+       display: inline;
+       padding: 10px;
+       background-color: black;
+       margin: 20px;
+
+   }
+
+   .headernavli a {
+       /* The a is used to direct that it's one of the child is anchor it is used for both class and tag */
+       text-decoration: none;
+       color: white;
+   }
+
+   .headernavli:hover {
+       background-color: aqua;
+   }
+
+
+
+   aside {
+       width: 30%;
+       height: 600px;
+       background-color: purple;
+       float: left;
+       /*Without float left they will overlap we have to move forward and make them differentiate*/
+       margin-top: 10px;
+   }
+
+   section {
+       width: 100%;
+       height: 300px;
+       background-color: black;
+       float: left;
+       margin-top: 10px;
+   }
+
+   main {
+       margin-top: 10px;
+       background-color: chocolate;
+       height: 600px;
+       width: 70%;
+       float: right;
+   }

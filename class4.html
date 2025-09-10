@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- DOM (document object model) prhna hai -->
+
+<head>
+    <title>HTML - Forms</title>
+</head>
+
+<body>
+    <center>
+        <form>
+            <h1>Student Registration Form</h1>
+
+            <div>
+                <label for="fullname">Full Name: </label>
+                <input type="text" placeholder="Enter your Full Name" id="fullname" value="" required />
+            </div>
+
+            <div>
+                <label>Gender</label>
+                <input type="radio" name="gender" value="male" />Male
+                <input type="radio" name="gender" value="female" />Female
+            </div>
+
+            <div>
+                <label for="age">Age:</label>
+                <input type="number" id="age" min="18" max="29" />
+            </div>
+
+            <div>
+                <label for="Email">Email: </label><input type="email" placeholder="Enter your email" id="Email"
+                    value="" />
+            </div>
+
+            <div>
+                <label for="region">Select Your Region</label>
+                <select id="region">
+                    <option value="Punjab">Punjab </option>
+                    <option value="Sindh" selected>Sindh</option>
+                    <option value="Balochistan">Balochistan</option>
+                    <option value="KPK">KPK</option>
+                </select>
+            </div>
+            <div>
+                <label for="password">Password: </label>
+                <input type="password" id="password" placeholder="Enter Your Password" minlength="8" maxlength="12"
+                    pattern="" />
+            </div>
+
+            <div>
+                <label for="date">Date</label>
+                <input type="date" id="date" min="" max="">
+            </div>
+
+            <div>
+                <label for="picture">Profile Pic</label>
+                <input type="file" id="picture" />
+            </div>
+
+            <div>
+                <h3>Select Courses</h3>
+                <input type="checkbox" name="courses[]" value="HTML" checked disabled />HTML
+                <input type="checkbox" value="JAVA" name="courses[]" />JAVA
+                <input type="checkbox" value="REACT" name="courses[]" />REACT
+                <input type="checkbox" value="CSS" name="courses[]" />CSS
+                <input type="checkbox" value="C++" name="courses[]" />C++
+            </div>
+
+            <div>
+                <input type="submit" value="Register" id="btn">
+
+                <button id="btn">Register</button>
+            </div>
+
+        </form>
+    </center>
+</body>
+
+</html>
